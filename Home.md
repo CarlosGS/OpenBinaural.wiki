@@ -4,7 +4,7 @@
 
 Bill of materials
 --
-* 3D printed **ear models**: left ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/binaural_mic_left.stl)) & right ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/binaural_mic_right.stl))
+* 3D printed **ear models**: left ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/binaural_mic_left.stl)) & right ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/binaural_mic_right.stl)) (download files with "right click -> save as")
 * **Middle support**: either laser cutted ([DXF](https://github.com/carlosgs/OpenBinaural/raw/master/wood_support.dxf)) or 3D printed ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/wood_support_assembled.stl))
 * **x6 M3 screws, length 10mm**
 * **x6 M3 nuts**
