@@ -16,9 +16,10 @@ Bill of materials
  * x1 5mm LED
  * x1 Stereo jack connector
  * Shielded stereo audio cable (1 meter)
+ * Thin & flexible stranded copper wire (spare pieces)
  * 9V battery (please think of the environment and use rechargeable ones ^^)
  * x1 1N4001 diode
- * x1 TL072
+ * x1 TL072 operational amplifier
  * x1 A100k dual potentiometer ([eBay](http://www.ebay.com/sch/items/?_nkw=A100k+dual&_sacat=&_ex_kw=&_mPrRngCbx=1&_udlo=&_udhi=&_sop=12&_fpos=&_fspt=1&_sadis=&LH_CAds=&rmvSB=true))
 
 ```
@@ -70,7 +71,7 @@ The wires have been glued in place to minimize strain in the connections.
 Integration with the 3D printed parts
 --
 
-Next you need to screw in the power switch and glue the microphones in place. I've used a hot-glue gun, if you do, make sure the microphone is not obstructed by the glue!!
+Next you need to screw in the power switch and glue the microphones in place. I've used a hot-glue gun, if you do, make sure the microphones are not obstructed by the glue!!
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/mic_placement.jpg)
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/earCanal_detail.png)
 
