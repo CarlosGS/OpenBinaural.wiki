@@ -8,13 +8,16 @@ Bill of materials
 * **Middle support**: either laser cutted ([DXF](https://github.com/carlosgs/OpenBinaural/raw/master/wood_support.dxf)) or 3D printed ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/wood_support_assembled.stl))
 * **x6 M3 screws, length 10mm**
 * **x6 M3 nuts**
-* 3D printed **potentiometer knob** ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/potentiometer_knob.stl))
-* Stereo microphone amplifier:
+* x1 3D printed **potentiometer knob** ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/potentiometer_knob.stl))
+* x1 [Stereo microphone amplifier](https://github.com/carlosgs/OpenBinaural/tree/master/Electronics):
  * x2 [POM-5238P-R](http://www.puiaudio.com/product-detail.aspx?categoryId=4&partnumber=POM-5238P-R) microphone capsules (or compatible)
- * Stereo jack connector
- * 1 meter of shielded stereo audio cable
+ * x1 Power switch
+ * x1 5mm LED
+ * x1 Stereo jack connector
+ * Shielded stereo audio cable (1 meter)
+ * 9V battery (think of the environment and use rechargeable ones ^^)
 
-
+**Required tools:** Soldering iron, hot glue gun, screwdriver  
 
 Assembly of the stereo microphone amplifier
 --
