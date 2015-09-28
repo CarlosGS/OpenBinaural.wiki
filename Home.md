@@ -19,12 +19,12 @@ Bill of materials
  * 9V battery (please think of the environment and use rechargeable ones ^^)
  * Resistors:
 
-´´´
+'''
     x4 100k (or 75k)
     x3 13.7k (or 13k)
     x2 50 Ohm (or 51 Ohm)
     x1 A100k dual potentiometer ([eBay](http://www.ebay.com/sch/items/?_nkw=A100k+dual&_sacat=&_ex_kw=&_mPrRngCbx=1&_udlo=&_udhi=&_sop=12&_fpos=&_fspt=1&_sadis=&LH_CAds=&rmvSB=true))
-´´´
+'''
 
  * Capacitors:
 ´´´
