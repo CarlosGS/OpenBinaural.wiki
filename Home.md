@@ -11,16 +11,16 @@ Bill of materials
 * **x6 M3 nuts**
 * x1 3D printed **potentiometer knob** ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/potentiometer_knob.stl))
 * x1 [**Stereo microphone amplifier**](https://github.com/carlosgs/OpenBinaural/tree/master/Electronics) ([Schematic](https://github.com/carlosgs/OpenBinaural/raw/master/Electronics/stereo_mic_amplifier.pdf), [Layout](https://github.com/carlosgs/OpenBinaural/raw/master/Electronics/pictures/stereo_mic_amplifier_layout.png), [Photolith PDF](https://github.com/carlosgs/OpenBinaural/raw/master/Electronics/Gerber/stereo_mic_amplifier-B_Cu.pdf), [Gerber](https://github.com/carlosgs/OpenBinaural/tree/master/Electronics/Gerber)):
- * x2 [POM-5238P-R](http://www.puiaudio.com/product-detail.aspx?categoryId=4&partnumber=POM-5238P-R) microphone capsules (or compatible)
- * x1 Power switch
- * x1 5mm LED
- * x1 Stereo jack connector
- * Shielded stereo audio cable (1 meter)
- * Thin & flexible stranded copper wire (spare pieces)
- * 9V battery (please think of the environment and use rechargeable ones ^^)
- * x1 1N4001 diode
- * x1 TL072 operational amplifier
- * x1 A100k dual potentiometer ([eBay](http://www.ebay.com/sch/items/?_nkw=A100k+dual&_sacat=&_ex_kw=&_mPrRngCbx=1&_udlo=&_udhi=&_sop=12&_fpos=&_fspt=1&_sadis=&LH_CAds=&rmvSB=true))
+ * x2 [**POM-5238P-R**](http://www.puiaudio.com/product-detail.aspx?categoryId=4&partnumber=POM-5238P-R) microphone capsules (or compatible)
+ * x1 **Power switch**
+ * x1 **5mm LED diode**
+ * x1 **3.5mm Stereo jack connector**
+ * Shielded **stereo audio cable** (1 meter)
+ * Thin & flexible **stranded copper wire** (spare pieces)
+ * **9V battery** (please think of the environment and use rechargeable ones ^^)
+ * x1 **1N4001** diode
+ * x1 **TL072** operational amplifier
+ * x1 **A100k dual potentiometer** ([eBay](http://www.ebay.com/sch/items/?_nkw=A100k+dual&_sacat=&_ex_kw=&_mPrRngCbx=1&_udlo=&_udhi=&_sop=12&_fpos=&_fspt=1&_sadis=&LH_CAds=&rmvSB=true))
 
 ```
 Resistors:
