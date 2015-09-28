@@ -38,6 +38,7 @@ Then solder the components according to the following guide. Use the [schematic]
 Lout, GND and Rout must be connected to the 3.5mm jack as follows:  
 
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/jack_connector.jpg)
+([image source](http://www.akitarescueoftulsa.com/balanced-audio-wiring-diagram/))
 
 The POM-5238P-R microphone capsules have the polarity shown in the figure:
 
