@@ -18,15 +18,19 @@ Bill of materials
  * Shielded stereo audio cable (1 meter)
  * 9V battery (please think of the environment and use rechargeable ones ^^)
  * Resistors:
-   * x4 100k (or 75k)
-   * x3 13.7k (or 13k)
-   * x2 50 Ohm (or 51 Ohm)
-   * x1 A100k dual potentiometer ([eBay](http://www.ebay.com/sch/items/?_nkw=A100k+dual&_sacat=&_ex_kw=&_mPrRngCbx=1&_udlo=&_udhi=&_sop=12&_fpos=&_fspt=1&_sadis=&LH_CAds=&rmvSB=true))
+´´´
+    x4 100k (or 75k)
+    x3 13.7k (or 13k)
+    x2 50 Ohm (or 51 Ohm)
+    x1 A100k dual potentiometer ([eBay](http://www.ebay.com/sch/items/?_nkw=A100k+dual&_sacat=&_ex_kw=&_mPrRngCbx=1&_udlo=&_udhi=&_sop=12&_fpos=&_fspt=1&_sadis=&LH_CAds=&rmvSB=true))
+´´´
  * Capacitors:
-   * x1 100nF
-   * x1 22uF
-   * x5 2.2uF
-   * x2 15pF
+´´´
+    x1 100nF
+    x1 22uF
+    x5 2.2uF
+    x2 15pF
+´´´
  * x1 1N4001 diode
  * x1 TL072
 
