@@ -15,13 +15,14 @@ Bill of materials
  * x1 5mm LED
  * x1 Stereo jack connector
  * Shielded stereo audio cable (1 meter)
- * 9V battery (think of the environment and use rechargeable ones ^^)
+ * 9V battery (please think of the environment and use rechargeable ones ^^)
 
 **Required tools:** Soldering iron, hot glue gun, screwdriver  
 
 Assembly of the stereo microphone amplifier
 --
 
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/stereo_mic_amplifier_assembly_steps.jpg)
 
 Integration with the 3D printed parts
 --
