@@ -22,6 +22,9 @@ Bill of materials
 Assembly of the stereo microphone amplifier
 --
 
+First step is to obtain the PCB. You can [either etch](http://fritzing.org/learning/tutorials/pcb-production-tutorials/diy-pcb-etching/) it with the [Photolith](https://github.com/carlosgs/OpenBinaural/raw/master/Electronics/Gerber/stereo_mic_amplifier-B_Cu.pdf), or [mill it](http://www.instructables.com/id/Make-your-own-PCBs-on-an-inexpensive-desktop-CNC-m/) with the [gerber and gcode files](https://github.com/carlosgs/OpenBinaural/tree/master/Electronics/Gerber/).  
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/stereo_mic_amp_pcbs.jpg)
+
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/stereo_mic_amplifier_assembly_steps.jpg)
 
 Integration with the 3D printed parts
