@@ -70,7 +70,7 @@ The wires have been glued in place to minimize strain in the connections.
 Integration with the 3D printed parts
 --
 
-Next you need to screw in the power switch and glue the microphones in place with a hot-glue gun:
+Next you need to screw in the power switch and glue the microphones in place. I've used a hot-glue gun, if you do, make sure the microphone is not obstructed by the glue!!
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/mic_placement.jpg)
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/earCanal_detail.png)
 
