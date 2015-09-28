@@ -1,6 +1,6 @@
 # OpenBinaural assembly instructions
 
-
+If you have a GoPro camera, [click here for the simplified instructions](#if-you-have-a-gopro-you-dont-need-the-amplifier-circuit).
 
 Bill of materials
 --
@@ -19,16 +19,6 @@ Bill of materials
  * 9V battery (please think of the environment and use rechargeable ones ^^)
 
 **Required tools:** Soldering iron, hot glue gun, screwdriver  
-
-If you have a GoPro you don't need the amplifier circuit
---
-There is a simple way to use the microphones without the amplifier circuit, plugging them into the GoPro connector:  
-
-![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/GoPro_pins_In_for_stereo_audio_by_Philippe_Benaim.jpg)
-
-![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_GoPro_by_Philippe_Benaim.jpg)
-
-Pictures by Philippe Benaim (Thank you!!!).
 
 
 Assembly of the stereo microphone amplifier
@@ -50,6 +40,18 @@ The wires have been glued in place to minimize strain in the connections.
 
 Integration with the 3D printed parts
 --
+
+
+
+If you have a GoPro you don't need the amplifier circuit
+--
+There is a simple way to use the microphones without the amplifier circuit, plugging them into the GoPro connector:  
+
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/GoPro_pins_In_for_stereo_audio_by_Philippe_Benaim.jpg)
+
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_GoPro_by_Philippe_Benaim.jpg)
+
+Pictures by Philippe Benaim (Thank you!!!).
 
 
 Author & license  
