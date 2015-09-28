@@ -18,6 +18,7 @@ Bill of materials
  * Shielded stereo audio cable (1 meter)
  * 9V battery (please think of the environment and use rechargeable ones ^^)
  * Resistors:
+
 ´´´
     x4 100k (or 75k)
     x3 13.7k (or 13k)
