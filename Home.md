@@ -19,7 +19,7 @@ Bill of materials
 
 **Required tools:** Soldering iron, hot glue gun, screwdriver  
 
-If you have a GoPro
+If you have a GoPro you don't need the amplifier circuit
 --
 There is a simple way to use the microphones without the amplifier circuit, plugging them into the GoPro connector:  
 
