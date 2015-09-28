@@ -29,6 +29,12 @@ Then solder the components according to the following guide. Use the [schematic]
 
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/stereo_mic_amplifier_assembly_steps.jpg)
 
+After soldering all the wires on the last step, the result will look like this:
+
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/stereo_mic_amplifier_assembled1.jpg)
+
+The wires have been glued in place to minimize strain in the connections.
+
 Integration with the 3D printed parts
 --
 
