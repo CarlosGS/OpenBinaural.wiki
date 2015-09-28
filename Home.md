@@ -35,7 +35,11 @@ Then solder the components according to the following guide. Use the [schematic]
 
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/stereo_mic_amplifier_assembly_steps.jpg)
 
-After soldering all the wires on the last step, the result will look like this:
+The POM-5238P-R microphone capsules have the polarity shown in the figure:
+
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/mic_polarity.jpg)
+
+After soldering all the wires, the result will look like this:
 
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/stereo_mic_amplifier_assembled1.jpg)
 
