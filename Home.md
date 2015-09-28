@@ -1,4 +1,4 @@
-# Assembly instructions
+# OpenBinaural assembly instructions
 
 
 
