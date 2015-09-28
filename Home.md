@@ -24,6 +24,7 @@ Bill of materials
     x2 50 Ohm (or 51 Ohm)
     x1 A100k dual potentiometer ([eBay](http://www.ebay.com/sch/items/?_nkw=A100k+dual&_sacat=&_ex_kw=&_mPrRngCbx=1&_udlo=&_udhi=&_sop=12&_fpos=&_fspt=1&_sadis=&LH_CAds=&rmvSB=true))
 ´´´
+
  * Capacitors:
 ´´´
     x1 100nF
@@ -31,6 +32,7 @@ Bill of materials
     x5 2.2uF
     x2 15pF
 ´´´
+
  * x1 1N4001 diode
  * x1 TL072
 
