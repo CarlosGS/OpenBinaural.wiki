@@ -55,12 +55,13 @@ The wires have been glued in place to minimize strain in the connections.
 Integration with the 3D printed parts
 --
 
-Next you need to screw in the power switch and glue the microphones in place:
+Next you need to screw in the power switch and glue the microphones in place with a hot-glue gun:
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/mic_placement.jpg)
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/earCanal_detail.png)
 
 Finally you can screw the potentiometer in place, that will hold the electronic board without glue:
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_electronics.jpg)
+Okay, you can use more glue to fix the main wire ;)
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_electronics_2.jpg)
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_electronics_3.jpg)
 
