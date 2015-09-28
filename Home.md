@@ -32,6 +32,7 @@ Pictures by Philippe Benaim (Thank you!!!).
 
 Assembly of the stereo microphone amplifier
 --
+The circuit we are about to build amplifies the signal from the microphone capsules into gain-controlled [line level](https://en.wikipedia.org/wiki/Line_level) that can be plugged into a camera or other recording devices.  
 
 First step is to obtain the PCB. You can [either etch](http://fritzing.org/learning/tutorials/pcb-production-tutorials/diy-pcb-etching/) it with the photolith ([PDF](https://github.com/carlosgs/OpenBinaural/raw/master/Electronics/Gerber/stereo_mic_amplifier-B_Cu.pdf)), or [mill it](http://www.instructables.com/id/Make-your-own-PCBs-on-an-inexpensive-desktop-CNC-m/) with the [gerber and gcode files](https://github.com/carlosgs/OpenBinaural/tree/master/Electronics/Gerber/).  
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/stereo_mic_amp_pcbs.jpg)
