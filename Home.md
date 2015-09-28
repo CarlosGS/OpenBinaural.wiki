@@ -88,7 +88,7 @@ Please send me pictures of your build! I'd love to see it!! :-)
 
 If you have a GoPro you don't need the amplifier circuit
 --
-There is a simple way to use the microphones without the amplifier circuit, plugging them into the GoPro connector:  
+There is a simple way to use the microphones without the amplifier circuit, plugging them into the GoPro USB-mini connector:  
 
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/GoPro_pins_In_for_stereo_audio_by_Philippe_Benaim.jpg)
 
