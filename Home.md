@@ -60,12 +60,12 @@ Next you need to screw in the power switch and glue the microphones in place wit
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/earCanal_detail.png)
 
 Finally you can screw the potentiometer in place, that will hold the electronic board without glue:
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_electronics_3.jpg)
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_electronics.jpg)
 Okay, you can use more glue to fix the main wire ;)
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_electronics_2.jpg)
-![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_electronics_3.jpg)
 
-Success!! :D
+You did it! Congratulations!! :D
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural.jpg)
 Please send me pictures of your build! I'd love to see it!! :-)
 
