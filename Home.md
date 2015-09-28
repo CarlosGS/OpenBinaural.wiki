@@ -35,6 +35,10 @@ Then solder the components according to the following guide. Use the [schematic]
 
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/stereo_mic_amplifier_assembly_steps.jpg)
 
+Lout, GND and Rout must be connected to the 3.5mm jack as follows:  
+
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/jack_connector.jpg)
+
 The POM-5238P-R microphone capsules have the polarity shown in the figure:
 
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/mic_polarity.jpg)
