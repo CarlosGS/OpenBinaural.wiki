@@ -35,6 +35,8 @@ Then solder the components according to the following guide. Use the [schematic]
 
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/stereo_mic_amplifier_assembly_steps.jpg)
 
+**Note:** Remember to solder the power switch between the 9V battery connector and the amplifier circuit.  
+
 Lout, GND and Rout must be connected to the 3.5mm jack as follows:  
 
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/Electronics/pictures/jack_connector.jpg)
