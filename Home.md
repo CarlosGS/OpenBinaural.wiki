@@ -55,7 +55,15 @@ The wires have been glued in place to minimize strain in the connections.
 Integration with the 3D printed parts
 --
 
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/earCanal_detail.png)
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/mic_placement.jpg)
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_electronics.jpg)
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_electronics_2.jpg)
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_electronics_3.jpg)
 
+Success!! :D
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural.jpg)
+Please send me pictures of your build! I'd love to see it!! :-)
 
 If you have a GoPro you don't need the amplifier circuit
 --
