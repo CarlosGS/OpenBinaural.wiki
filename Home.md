@@ -82,7 +82,7 @@ The battery connector is glued to the wooden support.
 You can use some more glue to fix the main audio wire.
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural_electronics_2.jpg)
 
-You did it! Congratulations!! :D
+You did it! Congratulations!! :D Now you can plug it into the "line in" connector in your computer and record super cool binaural audio (we recommend the free software [Audacity](http://www.audacityteam.org/)).  
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/OpenBinaural.jpg)
 Please send me pictures of your build! I'd love to see it!! :-)
 
