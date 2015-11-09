@@ -7,6 +7,7 @@ Bill of materials
 **Note:** download files with "right click -> save as"
 * 3D printed **ear models**: left ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/binaural_mic_left.stl)) & right ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/binaural_mic_right.stl))
 * **Middle support**: either laser cutted ([DXF](https://github.com/carlosgs/OpenBinaural/raw/master/wood_support.dxf)) or 3D printed ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/wood_support_assembled.stl))
+* **Metal insert for the tripod** (1/4" to 3/8" convert screw). [You can find it in eBay](www.ebay.com/sch/i.html?_nkw=1%2F4"+to+3%2F8"+convert+screw)
 * **x6 M3 screws, length 10mm**
 * **x6 M3 nuts**
 * x1 3D printed **potentiometer knob** ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/potentiometer_knob.stl))
@@ -70,6 +71,9 @@ The wires have been glued in place to minimize strain in the connections.
 
 Integration with the 3D printed parts
 --
+Now you can add the tripod metal insert ([eBay](www.ebay.com/sch/i.html?_nkw=1%2F4"+to+3%2F8"+convert+screw)) into the 3D printed ear support:  
+![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/tripod_mount.jpg)  
+**Assembly tip:** You can use a soldering iron to heat the part and screw it very tightly into the plastic.  
 
 Next you need to screw in the power switch and glue the microphones in place. I've used a hot-glue gun, if you do, make sure the microphones are not obstructed by the glue!!
 ![](https://raw.githubusercontent.com/carlosgs/OpenBinaural/master/pictures/mic_placement.jpg)
