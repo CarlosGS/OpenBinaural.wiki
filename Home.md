@@ -12,7 +12,7 @@ Bill of materials
 * **x6 M3 nuts**
 * x1 3D printed **potentiometer knob** ([STL](https://github.com/carlosgs/OpenBinaural/raw/master/potentiometer_knob.stl))
 * x1 [**Stereo microphone amplifier**](https://github.com/carlosgs/OpenBinaural/tree/master/Electronics) ([Schematic](https://github.com/carlosgs/OpenBinaural/raw/master/Electronics/stereo_mic_amplifier.pdf), [Layout](https://github.com/carlosgs/OpenBinaural/raw/master/Electronics/pictures/stereo_mic_amplifier_layout.png), [Photolith PDF](https://github.com/carlosgs/OpenBinaural/raw/master/Electronics/Gerber/stereo_mic_amplifier-B_Cu.pdf), [Gerber](https://github.com/carlosgs/OpenBinaural/tree/master/Electronics/Gerber)):
- * x2 [**POM-5238P-R**](http://www.puiaudio.com/product-detail.aspx?categoryId=4&partnumber=POM-5238P-R) microphone capsules (or compatible)
+ * x2 Electret microphone capsule (I used the [**POM-5238P-R**](http://www.puiaudio.com/product-detail.aspx?categoryId=4&partnumber=POM-5238P-R) but most will work)
  * x1 **Power switch**
  * x1 **5mm LED diode**
  * x1 **3.5mm Stereo jack connector**
