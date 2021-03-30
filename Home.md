@@ -1,6 +1,7 @@
 # OpenBinaural assembly instructions
 
 **Updates:**
+- Please note the below information might be outdated and better alternatives could be available.
 - Build tip: Simply removing the TL072 op-amp from its socket, turns the stereo microphone amplifier into a regulated attenuator circuit. This can actually yield better sound quality (since the electret mics already have an integrated amplifier) so we advise removing the TL072.
 - If you have a GoPro camera, [click here for the simplified instructions](#if-you-have-a-gopro-you-dont-need-the-amplifier-circuit).
 
@@ -105,6 +106,6 @@ Pictures by Philippe Benaim (Thank you!!!).
 
 Author & license  
 --
-Author: Carlos Garcia Saura (<http://www.carlosgs.es>)  
+Author: Carlos Garcia Saura 
 License: CC-BY-SA (<http://creativecommons.org/licenses/by-sa/4.0/>)  
 
